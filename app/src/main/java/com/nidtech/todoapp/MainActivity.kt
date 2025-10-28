@@ -6,8 +6,6 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Column
 import com.nidtech.todoapp.ui.theme.TodoAppTheme
-import androidx.compose.ui.graphics.Color
-import com.nidtech.todoapp.ui.theme.CounterScreen
 
 
 class MainActivity : ComponentActivity() {
